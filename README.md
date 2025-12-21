@@ -1,3 +1,11 @@
+![Domain](https://img.shields.io/badge/Domain-Cybersecurity-red)
+![Tool](https://img.shields.io/badge/Tool-Suricata-orange)
+![Platform](https://img.shields.io/badge/Platform-Kali%20Linux-black)
+![Status](https://img.shields.io/badge/Status-Completed-success)
+![Last Commit](https://img.shields.io/github/last-commit/ecstaticumed/CodeAlpha-Suricata-IDS)
+
+# 🛡️ Suricata Intrusion Detection System (IDS)
+
 # Suricata IDS Project
 
 ## Overview
